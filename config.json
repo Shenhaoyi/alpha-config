@@ -115,7 +115,8 @@
       "quote异常",
       "撮合异常",
       "AI",
-      "PALU"
+      "PALU",
+      "SENTIS"
     ],
     "use_bn_dex_price": [
       "CRCLon",
