@@ -114,8 +114,7 @@
       "临时拉黑",
       "quote异常",
       "撮合异常",
-      "SENTIS",
-      "PALU"
+      "SENTIS"
     ],
     "use_bn_dex_price": [
       "CRCLon",
