@@ -22,14 +22,12 @@
       "CASHCAT": 0.4,
       "Q": 1.5,
       "BTW": 1.5,
-      "AKE": 2,
+      "AKE": 1.5,
       "IDOL": 2,
       "GSTOCK": 4.6,
       "AIN": 1.5,
-      "BULLA": 3,
-      "POP": 3,
-      "FIHGT": 2,
-      "EVAA": 2,
+      "BULLA": 2,
+      "POP": 2,
       "----": 0,
       "42": 8,
       "4Stock": 3.2,
@@ -115,8 +113,7 @@
       "quote异常",
       "撮合异常",
       "BREW",
-      "FLORK",
-      "BROCCOLI"
+      "FLORK"
     ],
     "use_bn_dex_price": [
       "CRCLon",
