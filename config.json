@@ -58,7 +58,8 @@
       "TMX": 7.4,
       "TRIA": 7.2,
       "VITA": 4.8,
-      "ZRC": 8.3
+      "ZRC": 8.3,
+      "ZEUS": 4.3
     },
     "not_repeated_notify": [
       "不要重复通知，适用于额度大但没利润的"
@@ -99,7 +100,6 @@
       "AEON",
       "PIPE",
       "ROLL",
-      "ZEUS",
       "INX",
       "ZETA",
       "--流动性太差-",
@@ -111,7 +111,6 @@
     ],
     "bn_alpha_history": [
       "=已拉黑，但脚本还没剔除的=",
-      "ZEUS",
       "临时拉黑",
       "quote异常",
       "撮合异常",
@@ -149,6 +148,7 @@
       "TRIA",
       "VITA",
       "ZRC",
+      "ZEUS",
       "设置了自定义阈值的",
       "VVV",
       "FLUID",
