@@ -115,7 +115,8 @@
       "ZRC",
       "临时拉黑",
       "quote异常",
-      "撮合异常"
+      "撮合异常",
+      "Mog"
     ],
     "use_bn_dex_price": [
       "CRCLon",
