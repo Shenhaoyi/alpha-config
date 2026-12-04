@@ -70,7 +70,8 @@
       "NFT": 2300
     },
     "chain": [
-      "按链屏蔽（注意，全都得用小写）: Ethereum/Base/Arbitrum/Sonic/TRON/Sui/Robinhood"
+      "按链屏蔽（注意，全都得用小写）: Ethereum/Base/Arbitrum/Sonic/TRON/Sui/Robinhood",
+      "ethereum"
     ],
     "skip_quote": [
       "PePe",
@@ -115,8 +116,7 @@
       "ZRC",
       "临时拉黑",
       "quote异常",
-      "撮合异常",
-      "Mog"
+      "撮合异常"
     ],
     "use_bn_dex_price": [
       "CRCLon",
