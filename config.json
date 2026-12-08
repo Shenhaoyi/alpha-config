@@ -72,8 +72,7 @@
       "NFT": 2300
     },
     "chain": [
-      "按链屏蔽（注意，全都得用小写）: Ethereum/Base/Arbitrum/Sonic/TRON/Sui/Robinhood",
-      "sui"
+      "按链屏蔽（注意，全都得用小写）: Ethereum/Base/Arbitrum/Sonic/TRON/Sui/Robinhood"
     ],
     "skip_quote": [
       "PePe",
@@ -121,6 +120,7 @@
     ],
     "bn_alpha_history": [
       "=已拉黑，但脚本还没剔除的=",
+      "TRUTH",
       "临时拉黑",
       "quote异常",
       "撮合异常",
