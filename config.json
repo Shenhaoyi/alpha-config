@@ -128,11 +128,11 @@
     "bn_alpha_history": [
       "=已拉黑，但脚本还没剔除的=",
       "US",
+      "GAIB",
+      "WET",
       "临时拉黑",
       "quote异常",
-      "撮合异常",
-      "雪球",
-      "BREW"
+      "撮合异常"
     ],
     "use_bn_dex_price": [
       "CRCLon",
