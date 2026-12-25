@@ -33,7 +33,6 @@
       "AGT": 2.5,
       "VELVET": 2.5,
       "NAORIS": 3,
-      "US": 3,
       "SKYAI": 3,
       "POWER": 1.5,
       "EVAA": 2,
@@ -80,8 +79,7 @@
     "skip_quote": [
       "PePe",
       "CRCLon",
-      "NAVX",
-      "US"
+      "NAVX"
     ],
     "bn_alpha2": [],
     "okx_alpha": [],
