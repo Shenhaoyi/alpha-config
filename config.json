@@ -58,8 +58,7 @@
       "XNY": 4.1
     },
     "not_repeated_notify": [
-      "不要重复通知，适用于额度大但没利润的",
-      "APM"
+      "不要重复通知，适用于额度大但没利润的"
     ],
     "quote_amount": {
       "NFT": 1600
@@ -69,8 +68,7 @@
     ],
     "skip_quote": [
       "PePe",
-      "CRCLon",
-      "NAVX"
+      "CRCLon"
     ],
     "bn_alpha2": [],
     "okx_alpha": [],
@@ -112,7 +110,6 @@
     ],
     "bn_alpha_history": [
       "=已拉黑，但脚本还没剔除的=",
-      "PRL",
       "临时拉黑",
       "quote异常",
       "撮合异常"
